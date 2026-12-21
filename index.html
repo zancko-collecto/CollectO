@@ -490,7 +490,7 @@ $("sv").onclick=async()=>{
 
 /* Account (Supabase) */
 const SB_URL="https://hwgvrwxzkmnqqqcxyndu.supabase.co",SB_KEY="sb_publishable_ofXkQMCBOnLF2VBGQ5H3WA_UCIqqLJd";
-const USE_LOGIN=false; /* metti true quando Supabase è collegato per riattivare la schermata di accesso */
+const USE_LOGIN=true; /* metti true quando Supabase è collegato per riattivare la schermata di accesso */
 let db=null,me=null,myName="",loaded=false;
 try{if(USE_LOGIN)db=supabase.createClient(SB_URL,SB_KEY)}catch(e){}
 function renderAcc(){
